@@ -1,0 +1,35 @@
+{
+  "id": "edge-detect",
+  "name": "Neon edges",
+  "version": 1,
+  "parameters": [
+    {
+      "name": "Width",
+      "min": 1,
+      "max": 6,
+      "default": 2,
+      "step": 0.1
+    },
+    {
+      "name": "Sensitivity",
+      "min": 0.5,
+      "max": 8,
+      "default": 3,
+      "step": 0.1
+    },
+    {
+      "name": "Color speed",
+      "min": 0,
+      "max": 2,
+      "default": 0.2,
+      "step": 0.01
+    },
+    {
+      "name": "Neon color",
+      "min": 0,
+      "max": 1,
+      "default": 1,
+      "step": 1
+    }
+  ]
+}

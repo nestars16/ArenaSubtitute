@@ -1,0 +1,35 @@
+{
+  "id": "liquid-warp",
+  "name": "Liquid warp",
+  "version": 1,
+  "parameters": [
+    {
+      "name": "Displacement",
+      "min": 0,
+      "max": 60,
+      "default": 22,
+      "step": 0.5
+    },
+    {
+      "name": "Waves",
+      "min": 1,
+      "max": 20,
+      "default": 5,
+      "step": 0.1
+    },
+    {
+      "name": "Speed",
+      "min": 0,
+      "max": 2,
+      "default": 0.5,
+      "step": 0.01
+    },
+    {
+      "name": "Twist",
+      "min": 0,
+      "max": 4,
+      "default": 1,
+      "step": 0.01
+    }
+  ]
+}

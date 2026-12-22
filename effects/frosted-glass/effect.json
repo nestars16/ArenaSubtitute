@@ -1,0 +1,35 @@
+{
+  "id": "frosted-glass",
+  "name": "Frosted glass",
+  "version": 1,
+  "parameters": [
+    {
+      "name": "Distortion",
+      "min": 0,
+      "max": 40,
+      "default": 14,
+      "step": 0.5
+    },
+    {
+      "name": "Blur",
+      "min": 0,
+      "max": 24,
+      "default": 6,
+      "step": 0.5
+    },
+    {
+      "name": "Grain size",
+      "min": 16,
+      "max": 240,
+      "default": 90,
+      "step": 1
+    },
+    {
+      "name": "Motion",
+      "min": 0,
+      "max": 2,
+      "default": 0,
+      "step": 0.01
+    }
+  ]
+}

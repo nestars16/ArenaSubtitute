@@ -1,0 +1,21 @@
+{
+  "id": "light-wash",
+  "name": "Light wash",
+  "version": 1,
+  "parameters": [
+    {
+      "name": "Speed",
+      "min": 0,
+      "max": 2,
+      "default": 0.3,
+      "step": 0.01
+    },
+    {
+      "name": "Intensity",
+      "min": 0,
+      "max": 1,
+      "default": 0.5,
+      "step": 0.01
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+services:
+  visuals:
+    build: .
+    image: arena-substitute:dev
+    user: ${LOCAL_UID:-1000}:${LOCAL_GID:-1000}
+    environment:
+      DISPLAY: ${DISPLAY:-:0}
+      WAYLAND_DISPLAY: ${WAYLAND_DISPLAY:-wayland-0}
+      XDG_RUNTIME_DIR: /mnt/wslg/runtime-dir
+      XDG_CACHE_HOME: /tmp/arena-cache
+      HOME: /tmp
+      PULSE_SERVER: unix:/mnt/wslg/PulseServer
+      QT_QPA_PLATFORM: ${QT_QPA_PLATFORM:-xcb}
+      QSG_RHI_BACKEND: opengl
+      GALLIUM_DRIVER: d3d12
+      LD_LIBRARY_PATH: /usr/lib/wsl/lib
+    devices:
+      - /dev/dxg:/dev/dxg
+    volumes:
+      - /tmp/.X11-unix:/tmp/.X11-unix:ro
+      - /mnt/wslg:/mnt/wslg:ro
+      - /usr/lib/wsl:/usr/lib/wsl:ro
+      - ${MEDIA_DIR:-./media}:/media:ro
+      - ${VISUALS_DATA_DIR:-./.dev-data}:/data
+    working_dir: /media
+    command: ["arena-substitute", "--data-dir", "/data"]

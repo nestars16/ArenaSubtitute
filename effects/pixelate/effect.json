@@ -1,0 +1,14 @@
+{
+  "id": "pixelate",
+  "name": "Pixelate",
+  "version": 1,
+  "parameters": [
+    {
+      "name": "Columns",
+      "min": 8,
+      "max": 320,
+      "default": 64,
+      "step": 1
+    }
+  ]
+}

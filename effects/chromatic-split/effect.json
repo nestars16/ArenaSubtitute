@@ -1,0 +1,35 @@
+{
+  "id": "chromatic-split",
+  "name": "RGB split",
+  "version": 1,
+  "parameters": [
+    {
+      "name": "Separation",
+      "min": 0,
+      "max": 40,
+      "default": 12,
+      "step": 0.5
+    },
+    {
+      "name": "Direction",
+      "min": -180,
+      "max": 180,
+      "default": 0,
+      "step": 1
+    },
+    {
+      "name": "Radial",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "step": 1
+    },
+    {
+      "name": "Pulse speed",
+      "min": 0,
+      "max": 2,
+      "default": 0.2,
+      "step": 0.01
+    }
+  ]
+}

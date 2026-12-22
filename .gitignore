@@ -1,0 +1,12 @@
+/target/
+/.qmlls.ini
+/media/*
+!/media/.gitkeep
+/artifacts/
+
+.dev-data/
+
+/effects/*/*.qsb
+/effects/*/compiled-source.frag
+
+/transitions/*.qsb
